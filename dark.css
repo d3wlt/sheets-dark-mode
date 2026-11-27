@@ -1,4 +1,5 @@
-/* The grid is drawn on <canvas>, so per-element dark colors can't reach it.
+/* The Sheets grid and the Docs page are drawn on <canvas>, so per-element
+   dark colors can't reach them.
    Invert the whole page instead; hue-rotate keeps cell colors' hues roughly intact.
    Dialogs and pickers in cross-origin iframes are covered too, since the filter
    applies to everything rendered inside <html>. */
@@ -8,7 +9,7 @@ html:not([data-sheets-dark-off]) {
 }
 
 /* Undo the inversion for things that must keep their real colors:
-   photos and avatars, the Sheets logo, and color picker swatches
+   photos and avatars, the app logo, and color picker swatches
    (so the color you click is the color you get). */
 html:not([data-sheets-dark-off]) :is(
   img,
