@@ -1,15 +1,15 @@
-# Sheets & Docs Dark Mode
+# Sheets, Docs & Search Console Dark Mode
 
-Chrome/Brave extension that puts Google Sheets and Google Docs in dark mode: the cell grid or document page, toolbar, menus, dialogs and sidebars.
+Chrome/Brave extension that puts Google Sheets, Google Docs and Google Search Console (`search.google.com`) in dark mode: the cell grid or document page, toolbar, menus, dialogs and sidebars.
 
 ## Install
 
 1. Open `brave://extensions` (or `chrome://extensions`).
 2. Turn on **Developer mode**.
 3. Click **Load unpacked** and pick this folder.
-4. Reload any open Sheets and Docs tabs.
+4. Reload any open Sheets, Docs and Search Console tabs.
 
-After updating the folder (for example with `git pull`), click the reload icon on the extension's card in `brave://extensions`, then reload open Sheets and Docs tabs.
+After updating the folder (for example with `git pull`), click the reload icon on the extension's card in `brave://extensions`, then reload open Sheets, Docs and Search Console tabs.
 
 Click the toolbar icon to turn it on or off (the badge shows `OFF` while it is off). The setting applies to every Sheets and Docs tab right away.
 
