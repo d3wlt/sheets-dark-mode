@@ -9,13 +9,15 @@ html:not([data-sheets-dark-off]) {
 }
 
 /* Undo the inversion for things that must keep their real colors:
-   photos and avatars, the app logo, and color picker swatches
+   photos and avatars, the app logo, Search Console's country flags (a CSS
+   sprite on a <div>, not an <img>), and color picker swatches
    (so the color you click is the color you get). */
 html:not([data-sheets-dark-off]) :is(
   img,
   video,
   picture,
   .docs-branding-icon-img,
+  .Fy0Xbe,
   .docs-material-colorpalette-colorswatch,
   .docs-material-color-swatch-color,
   .jfk-palette-colorswatch,
